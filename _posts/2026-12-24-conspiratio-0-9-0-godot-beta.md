@@ -6,12 +6,12 @@ excerpt: "Eine neue Version von Conspiratio liegt unter dem Baum: Der erste Clie
 
 Werte Spieler,
 
-wir wünschen euch und euren Familien ein angenehmes Weihnachtsfest!
-Eine neue Version von Conspiratio liegt unter dem Baum: Der erste Client mit der Godot Engine. Betrachtet diese Version bitte als Beta, denn vieles ist noch ungetestet und unfertig aber es gibt auch jede Menge Neuheiten. Mein Plan, im Herbst einen ersten Stand auszuliefern, hat sich leider aufgrund beruflichem und privatem Stress verschoben.
-Nun sind wir aber froh, diese Version zum Testen für euch zur Verfügung zu stellen und wünsche euch viel Spaß dabei.
+wir wünschen euch und euren Familien ein angenehmes Weihnachtsfest!<br>
+Eine neue Version von Conspiratio liegt unter dem Baum: Der erste Client mit der Godot Engine. Betrachtet diese Version bitte als Beta, denn vieles ist noch ungetestet und unfertig aber es gibt auch jede Menge Neuheiten. Mein Plan, im Herbst einen ersten Stand auszuliefern, hat sich leider aufgrund beruflichem und privatem Stress verschoben.<br>
+Nun sind wir aber froh, diese Version zum Testen für euch zur Verfügung zu stellen und wünsche euch viel Spaß dabei.<br>
 Alte Spielstände lassen sich damit übrigens nicht laden. Ich möchte auch unserem neuen Contributor Bernd Verst für die vielen Korrekturen danken.
 
-Hier findet ihr das Release: <https://github.com/Conspiratio/Conspiratio.Godot/releases/tag/v0.9.0-godot-beta>
+Hier findet ihr das Release: [Conspiratio 0.9.0-godot-beta](https://github.com/Conspiratio/Conspiratio.Godot/releases/tag/v0.9.0-godot-beta)
 
 Die wichtigsten Neuerungen im Vergleich zum alten Client:
 
