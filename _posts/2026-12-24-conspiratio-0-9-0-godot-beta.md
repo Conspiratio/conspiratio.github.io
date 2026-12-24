@@ -1,0 +1,50 @@
+---
+title: "Frohe Weihnachten und Conspiratio 0.9.0-godot-beta"
+date: 2026-12-24 15:00:00 +0000
+excerpt: "Eine neue Version von Conspiratio liegt unter dem Baum: Der erste Client mit der Godot Engine."
+---
+
+Werte Spieler,
+
+wir wünschen euch und euren Familien ein angenehmes Weihnachtsfest!<br>
+Eine neue Version von Conspiratio liegt unter dem Baum: Der erste Client mit der Godot Engine. Betrachtet diese Version bitte als Beta, denn vieles ist noch ungetestet und unfertig aber es gibt auch jede Menge Neuheiten. Mein Plan, im Herbst einen ersten Stand auszuliefern, hat sich leider aufgrund beruflichem und privatem Stress verschoben.<br>
+Nun sind wir aber froh, diese Version zum Testen für euch zur Verfügung zu stellen und wünsche euch viel Spaß dabei.<br>
+Alte Spielstände lassen sich damit übrigens nicht laden. Ich möchte auch unserem neuen Contributor Bernd Verst für die vielen Korrekturen danken.
+
+Hier findet ihr das Release: [Conspiratio 0.9.0-godot-beta](https://github.com/Conspiratio/Conspiratio.Godot/releases/tag/v0.9.0-godot-beta)
+
+Die wichtigsten Neuerungen im Vergleich zum alten Client:
+
+- Plattform: Windows, Linux und Mac
+- Duelle: Amtsträger beleidigen, Duell als Wortgefecht, Fechtunterricht
+- Erpressen mit gesammelten Beweisen
+- Mätresse nehmen
+- Gericht ausgebaut: eigene Aussage wählen, Zeugen, Plädoyers
+- KI-Spieler schlägt zurück: sabotiert und schwärzt an
+- Märkte sättigen sich
+- Produktionsfertigkeit je Ware
+- Faktor anstellen
+- Auf mehrere Ämter gleichzeitig bewerben
+- Ahnentafel und persönliche Grabinschrift
+- Fremde Stützpunkte angreifen
+- Aufträge (Missionen) mit Bestenliste
+- Spielerprofile mit Statistik über alle Spiele
+- Katastrophen: Sturm, Flut, Brand, Erdbeben, Pest
+- Fehler melden direkt aus dem Spiel
+- Neues Online-Handbuch
+
+Woran wir bei diesem Stand noch arbeiten möchten:
+
+- Balancing: Da muss noch einiges passieren, euer Feedback hilft hier sehr
+- Allgemeiner Feinschliff
+- Inhalte, vor allem Texte: Die bisherigen KI-Texte für den neuen Inhalt durch eigene Texte ersetzen
+- Geheime Aufträge für lokale Hot-Seat Runden
+
+Nächste große Projekte sind:
+
+- Mobile Builds und Touchbedienung für Android/iOS testen
+- Übersetzungen in andere Sprachen, englisch zuerst
+- Grafische Überarbeitung, Kämpfe und Duelle grafisch darstellen
+- Online-Multiplayer
+
+Euer Sir Toby und das Conspiratio Team

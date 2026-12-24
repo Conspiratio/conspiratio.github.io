@@ -7,26 +7,30 @@ redirect_from:
 
 ## Der neue Client (Godot)
 
-Conspiratio wird von Grund auf neu gebaut: derselbe Spielinhalt, neue Oberfläche, Godot 4.7
-statt WinForms. Der neue Client ist inhaltlich vollständig und wird derzeit geprüft — eine
-erste Fassung erscheint demnächst.
+Conspiratio wurde von Grund auf neu gebaut: derselbe Spielinhalt, neue Oberfläche, Godot 4.7
+statt WinForms. Die erste Fassung ist eine **Beta zum Testen** für Windows, Linux und macOS.
 
-<p class="hinweis">
-  Bis dahin ist die WinForms-Fassung darunter die spielbare Version.
+<p><a class="knopf" href="https://github.com/Conspiratio/Conspiratio.Godot/releases/tag/v0.9.0-godot-beta">Version 0.9.0-godot-beta herunterladen</a></p>
+
+<p>
+  24.12.2026 ·
+  <a href="https://github.com/Conspiratio/Conspiratio.Godot/blob/main/CHANGELOG.md">Changelog</a> ·
+  <a href="https://github.com/Conspiratio/Conspiratio.Godot">Quellcode</a>
 </p>
 
-- [Entwicklungsstand und Quellcode](https://github.com/Conspiratio/Conspiratio.Godot)
-- [Was neu sein wird](https://github.com/Conspiratio/Conspiratio.Godot/blob/main/CHANGELOG.md)
+Der Knopf führt zur Release-Seite auf GitHub. Dort liegen die Pakete für alle drei Systeme und
+eine Anleitung für den ersten Start.
 
-Er erscheint für **Windows und Linux** — beide Fassungen entstehen aus demselben Stand und
-werden automatisch gebaut.
+<p class="hinweis">
+  Spielstände aus dem bisherigen Client lassen sich nicht laden. Beide Clients lassen sich
+  nebeneinander nutzen.
+</p>
 
-**Systemvoraussetzungen:** Windows 10 oder Windows 11 beziehungsweise eine aktuelle
-Linux-Distribution, dazu [.NET 8](https://dotnet.microsoft.com/download/dotnet/8.0).
+**Systemvoraussetzungen:** Windows 10 oder Windows 11, eine aktuelle Linux-Distribution
+beziehungsweise macOS ab 13 (Apple Silicon) oder ab 11 (Intel). Eine Installation ist nicht
+nötig, .NET 8 ist enthalten.
 
-Ein eigenes Handbuch zum neuen Client entsteht gerade; bis dahin gilt das
-[bestehende Wiki](https://github.com/Conspiratio/Conspiratio.Wiki/wiki), dessen Spielregeln
-für beide Clients dieselben sind.
+Die Spielregeln stehen im [Handbuch](https://conspiratio.net/Conspiratio.Wiki/).
 
 ## Der bisherige Client (WinForms)
 
