@@ -313,11 +313,17 @@ def die_startseite_zeigt_die_neuesten_meldungen() -> None:
 @pruefung
 def keine_platzhalter_in_der_ausgabe() -> None:
     """Waehrend des Aufbaus standen Platzhalter auf halbfertigen Seiten.
-    Keiner davon darf je veroeffentlicht werden."""
+    Keiner davon darf je veroeffentlicht werden.
+
+    In einer Newsmeldung ist "Platzhalter" ein gewoehnliches Wort (so in der zur
+    0.9.0-godot-beta), dort zaehlen nur die uebrigen Verraeter."""
+    news = set(meldungen())
     for seite in seiten():
         text = seite.read_text(encoding="utf-8")
         pfad = seite.relative_to(SITE)
         for verraeter in ("BITTE-AUSFUELLEN", "Platzhalter", "TODO", "Lorem ipsum"):
+            if verraeter == "Platzhalter" and seite in news:
+                continue
             pruefe(verraeter not in text, f"{pfad}: enthaelt den Platzhalter '{verraeter}'")
 
 
