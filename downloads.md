@@ -10,10 +10,10 @@ redirect_from:
 Conspiratio wurde von Grund auf neu gebaut: derselbe Spielinhalt, neue Oberfläche, Godot 4.7
 statt WinForms. Die erste Fassung ist eine **Beta zum Testen** für Windows, Linux und macOS.
 
-<p><a class="knopf" href="https://github.com/Conspiratio/Conspiratio.Godot/releases/tag/v0.9.0-godot-beta">Version 0.9.0-godot-beta herunterladen</a></p>
+<p><a class="knopf" href="https://github.com/Conspiratio/Conspiratio.Godot/releases/tag/v0.9.1-godot-beta">Version 0.9.1-godot-beta herunterladen</a></p>
 
 <p>
-  24.12.2026 ·
+  27.12.2026 ·
   <a href="https://github.com/Conspiratio/Conspiratio.Godot/blob/main/CHANGELOG.md">Changelog</a> ·
   <a href="https://github.com/Conspiratio/Conspiratio.Godot">Quellcode</a>
 </p>

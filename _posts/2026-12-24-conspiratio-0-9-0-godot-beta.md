@@ -14,6 +14,9 @@ Alte Spielstände lassen sich damit übrigens nicht laden. Ich möchte auch unse
 Hier findet ihr das Release: <https://github.com/Conspiratio/Conspiratio.Godot/releases/tag/v0.9.0-godot-beta>
 {: style="overflow-wrap: anywhere"}
 
+Nachtrag vom 27.12.2026: Hier findet ihr das neue Release 0.9.1-godot-beta mit Fehlerkorrekturen: <https://github.com/Conspiratio/Conspiratio.Godot/releases/tag/v0.9.1-godot-beta>
+{: style="overflow-wrap: anywhere"}
+
 Die wichtigsten Neuerungen im Vergleich zum alten Client:
 
 - Plattform: Windows, Linux und Mac
